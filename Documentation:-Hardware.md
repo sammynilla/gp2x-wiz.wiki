@@ -19,7 +19,7 @@ It provides two RGB layers (supporting a wide variety of color formats, includin
 ## RAM
 64MB of RAM in the Wiz, 16MB of which are reserved for framebuffers, sound buffers, and the 3D hardware.
 ## Screen
-The Wiz uses a Taiwanese C0283QGLC-T 2.8", 320x240 AMOLED module. This is driven by a Samsung S6E63D6 display driver, which in turn receives data from the Wiz. The screen has a resistive touchscreen overlay, which is connected directly to the Pollux. Display backlight is connected to PWM0 on the Pollux, and setting the timings for this will alter the brightness.
+The Wiz uses a Taiwanese C0283QGLC-T 2.8", 320x240 [[AMOLED|Documentation:-OLED]] module. This is driven by a Samsung S6E63D6 display driver, which in turn receives data from the Wiz. The screen has a resistive touchscreen overlay, which is connected directly to the Pollux. Display backlight is connected to PWM0 on the Pollux, and setting the timings for this will alter the brightness.
 * [AMOLED module datasheet](https://www.gp2x.dev/archives/docs/wiz/CMEL_C0283QGLC-T_2.8.pdf)
 * [Display driver datasheet](https://www.gp2x.dev/archives/docs/wiz/Data%20Sheet_S6E63D6X_2p4_2p8_REV1%5b1%5d.10_20071105.pdf)
 ## Controls

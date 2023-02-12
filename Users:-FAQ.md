@@ -22,7 +22,7 @@ Sometimes, one-sided pressure from the case can cause inaccuracy. In this case, 
 Changing the Wiz clock speed by overclocking or underclocking is known to cause issues with touchscreen accuracy.
 
 ## Why are my video files not playing correctly on the Wiz?
-An expanded port of Mplayer by Ikari is available which has support for H/W YUV 4:2:0 layer, overclocking, subtitles, multiple file formats, and several additional features over the built-in Wiz player. It is available on the Wiz Archive at OpenHandhelds.org
+An expanded port of [Mplayer](https://dl.openhandhelds.org/cgi-bin/wiz.cgi?0,0,0,0,114,413) by Ikari is available which has support for H/W YUV 4:2:0 layer, overclocking, subtitles, multiple file formats, and several additional features over the built-in Wiz player. It is available on the [Wiz Archive](https://dl.openhandhelds.org/cgi-bin/wiz.cgi) at [OpenHandhelds.org](https://www.openhandhelds.org/index.php)
 
 Currently the built-in Wiz video player only supports videos compressed using either MP4, DivX, or XviD codecs. Furthermore, even if a video file uses the correct codec for compression it may still not play back correctly on the Wiz if it has a resolution that is too large relative to the screens.
 

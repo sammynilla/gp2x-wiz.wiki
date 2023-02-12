@@ -1,4 +1,5 @@
 # FAQ
+The text found on this page was copied and proofread from [here](https://web.archive.org/web/20120224051322/http://gp2xwiz.co.uk/wiki/FAQ) on the Wayback Engine.
 ## How do I install emulators, games and other applications?
 Unlike Windows applications, which tend to install themselves, there is no need to do that with Wiz applications. Simply unzip the archive it comes in, consult the README file and then copy the required files to a folder somewhere on your SD card. Then, if using the default Wiz menu, you simply select "Launcher", navigate to the applications folder and select the "appname.gpe" file.
 

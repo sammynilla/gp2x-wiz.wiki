@@ -1,4 +1,3 @@
-# Hardware documentation
 The text found on this page was copied and proofread from [here](https://web.archive.org/web/20120419155514/http://gp2xwiz.co.uk/wiki/Hardware_documentation#Overview) on the Wayback Engine.
 
 Datasheets and documents can all be found [here](https://www.gp2x.dev/), and are personally backed up for posterity in case that website ever ceases to exist.

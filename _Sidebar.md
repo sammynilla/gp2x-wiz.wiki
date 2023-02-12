@@ -1,4 +1,4 @@
-• [[Home|Home#gp2x-wiz]]  
+• [[Home|Home#GP2X-Wiz]]  
 • Users  
    • [[FAQ|Users:-FAQ#FAQ]]  
 • Developers  
